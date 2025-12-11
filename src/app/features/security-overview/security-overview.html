@@ -1,0 +1,11 @@
+<app-page-header
+			kicker="Security"
+			title="Security by design"
+			subtitle="We assume compromise, embrace zero trust and design systems that fail safely instead of silently."
+></app-page-header>
+
+<section class="security-cards">
+	@for (cards of cardsList; track cards.title) {
+		<pb-card [title]="cards.title" [text]="cards.text"></pb-card>
+	}
+</section>

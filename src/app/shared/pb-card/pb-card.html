@@ -1,0 +1,20 @@
+<article
+			role="article"
+			class="intro-pill"
+			[class.pb-mini-card]="variant() === 'mini'"
+			[class.pb-card]="variant() !== 'mini'"
+			[attr.aria-labelledby]="titleId()"
+>
+	@if (title()) {
+		<h3 [id]="titleId()">
+			{{ title() }}
+		</h3>
+	}
+	<ng-content></ng-content>
+
+	@if (content()) {
+		<p>
+			{{ content() }}
+		</p>
+	}
+</article>

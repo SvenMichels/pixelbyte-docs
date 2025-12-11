@@ -1,0 +1,38 @@
+<!-- filepath: c:\Users\Admin\WebstormProjects\pixelbyte-docs\src\app\layout\main-layout\main-layout.html -->
+<div class="layout">
+	<aside class="sidebar">
+		<div class="logo">
+			<div class="logo-mark">PB</div>
+			<div class="logo-text">
+				<span class="brand-name">PixelByte Docs</span>
+				<span class="brand-tagline">Engineering the Future of Cyber Defense</span>
+			</div>
+		</div>
+
+		<nav class="pb-nav">
+			@for (item of navItems; track item.path) {
+				<a
+							[routerLink]="item.path"
+							routerLinkActive="active"
+							class="pb-nav-link"
+				>
+					{{ item.label }}
+				</a>
+			}
+		</nav>
+
+		<div class="sidebar-footer">
+			<span class="lyracat-label">LyraCat is watching your code 👀</span>
+		</div>
+	</aside>
+
+	<main class="content">
+		<header class="topbar">
+			<h1>{{ appTitle() }}</h1>
+		</header>
+
+		<section class="page">
+			<router-outlet></router-outlet>
+		</section>
+	</main>
+</div>

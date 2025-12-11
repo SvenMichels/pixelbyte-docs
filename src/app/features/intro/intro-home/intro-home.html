@@ -1,0 +1,17 @@
+<app-page-header
+			kicker="Introduction"
+			title="Welcome to PixelByte"
+			subtitle="Pixel for pixel and byte for byte, we engineer the future of cyber defense."
+></app-page-header>
+
+<section class="intro-grid">
+	@for (cards of cardsList; track cards.title) {
+		<pb-card [title]="cards.title" [text]="cards.text"></pb-card>
+	}
+</section>
+
+<section class="intro-grid intro-grid-3">
+	@for (cards of cardsList; track cards.title) {
+		<pb-card variant="mini" [title]="cards.title" [text]="cards.text"></pb-card>
+	}
+</section>

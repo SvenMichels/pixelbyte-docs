@@ -1,0 +1,14 @@
+<!-- filepath: c:\Users\Admin\WebstormProjects\pixelbyte-docs\src\app\shared\page-header\page-header.html -->
+<header class="page-header">
+	@if (kicker()) {
+		<p class="kicker">{{ kicker() }}</p>
+	}
+
+	<h1>{{ title() }}</h1>
+
+	@if (subtitle()) {
+		<p class="subtitle">
+			{{ subtitle() }}
+		</p>
+	}
+</header>

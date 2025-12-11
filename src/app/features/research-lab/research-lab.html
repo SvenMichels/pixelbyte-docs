@@ -1,0 +1,5 @@
+<section class="research-cards">
+	@for (cards of cardsList; track cards.title) {
+		<pb-card [title]="cards.title" [text]="cards.text"></pb-card>
+	}
+</section>
